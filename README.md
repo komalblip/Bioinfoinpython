@@ -11,7 +11,6 @@ Link: https://youtube.com/playlist?list=PLpSOMAcxEB_hD18TAtBrTlRJDyu-PmRbj&si=tQ
 ## what I learned
 - Basic sequence analysis in Python
 - Understanding workflow logic
--  Understanding workflow logic
 
 ## Status
 Practice / Learning Project
