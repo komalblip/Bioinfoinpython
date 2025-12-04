@@ -1,4 +1,4 @@
-# Bioinfoinpython
+# dna-analysis-python
 This repository contains my practice code from learning bioinformatics workflow.
 The purpose of this project is to understand and implemment basic script used in bioinformatics analysis.
 ---
